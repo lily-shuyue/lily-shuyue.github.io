@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lily Bao — Service & Product System Designer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Lily Bao</h1>
+        <p class="subtitle">Service & Product System Designer</p>
+        <p class="bio">
+            Royal College of Art graduate. Bridging physical touchpoints, digital ecosystems, and market viability.
+        </p>
+        <p class="status">Portfolio coming soon.</p>
+        <div class="links">
+            <a href="mailto:your-email@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/your-linkedin" target="_blank">LinkedIn</a>
+        </div>
+    </div>
+</body>
+</html>
